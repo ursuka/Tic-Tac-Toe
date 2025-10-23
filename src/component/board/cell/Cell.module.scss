@@ -1,0 +1,24 @@
+.cell {
+    width: 100px;
+    height: 100px;
+    z-index: 2;
+    background: #14bdac;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.icon {
+    width: 100%;
+    height: 100%;
+}
+
+.cross {
+    color: #545454;
+}
+
+.circle {
+    color: #f2ebd3;
+}

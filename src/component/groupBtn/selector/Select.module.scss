@@ -1,0 +1,32 @@
+.select {
+    cursor: pointer;
+    width: auto;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #10ac9c;
+    font-size: larger;
+    color: white;
+    border: none;
+    font-family: "Quicksand", sans-serif;
+}
+
+.select:hover {
+    background-color: #0f8c7f;
+}
+
+.option {
+    width: auto;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #10ac9c;
+    font-size: larger;
+    color: white;
+    border: none;
+    font-family: "Quicksand", sans-serif;
+
+}
+
+.select:focus-visible {
+    border: none;
+    outline: none;
+}
